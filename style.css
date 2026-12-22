@@ -1,0 +1,25 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: lightblue;
+}
+
+h1 {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+}
+
+h2 {
+    color: navy;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+img {
+    margin: 20px;
+}
